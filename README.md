@@ -19,7 +19,7 @@ La aplicación cuenta con una interfaz gráfica intuitiva similar a una calculad
 
 * **Pantalla de operaciones:** Cuadro de texto superior donde se visualizan y escriben las expresiones matemáticas.
 * **Teclado numérico:** Botones del `0` al `9` y punto decimal (`.`).
-* **Operadores y agrupación:** Botones para signos aritméticos (`+`, `-`, `*`, `/`) y paréntesis `(` `)` para agrupar operaciones.
+* **Operadores:** Botones para signos aritméticos (`+`, `-`, `*`, `/`).
 
 
 ### Funciones principales:
